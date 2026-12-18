@@ -28,3 +28,8 @@ View your app in AI Studio: https://ai.studio/apps/drive/1TURwXZ0ex0jgTh5sgAqpMB
 
 ---
 *Built with AI Studio · by [NAN Marketing Agency](https://nidaayesha.com) — AI video ads & tools.*
+
+## Websites
+
+- [NAN Marketing Agency — AI video ads, agents and digital marketing guides](https://nidaayesha.com/)
+- [AI Video Detector — spot AI-generated and deepfake videos](https://aivideodetector.site/)
