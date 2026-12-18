@@ -20,5 +20,11 @@ View your app in AI Studio: https://ai.studio/apps/drive/1TURwXZ0ex0jgTh5sgAqpMB
    `npm run dev`
 
 
+## Free tools
+
+- [Free Password Generator & Strength Checker](https://nan-passwordtools.surge.sh/) — generate strong passwords and check their strength in your browser.
+- [Free Text Tools Online](https://nan-texttools.surge.sh/) — word counter, case converter and more everyday text utilities.
+- [Free Image Compressor, Resizer & Converter](https://nan-imagetools.surge.sh/) — compress, resize and convert images online for free.
+
 ---
 *Built with AI Studio · by [NAN Marketing Agency](https://nidaayesha.com) — AI video ads & tools.*
