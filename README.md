@@ -29,6 +29,9 @@ View your app in AI Studio: https://ai.studio/apps/drive/1TURwXZ0ex0jgTh5sgAqpMB
 - [AIAutomationHub — Free AI Automation Tools & Prompts](https://nan-aiautomation.surge.sh/) — free AI automation tools and ready-to-use prompts.
 - [Free Freelance Contract Templates & Builder Online](https://contractbuilder.surge.sh/) — build a freelance contract from free templates.
 - [Free Data Analyst Tools — CSV Analyzer, Charts & Statistics](https://datatools.surge.sh/) — analyze CSV data, make charts and run quick statistics in your browser.
+- [AIPodcastVoice — Free AI Podcast Tools & Voices](https://nan-aipodcastvoice.surge.sh/) — free AI podcast voice tools, scripts and episode helpers.
+- [AIProductVideo — Free Product Video Scripts & Ads](https://nan-aiproductvideo.surge.sh/) — free product video script and ad concept tools for sellers.
+- [AIReelsMaker — Free AI Reels Maker Tools, Hooks & Guides](https://nan-aireels.surge.sh/) — free AI reels maker tools, hooks and short-video guides.
 
 ---
 *Built with AI Studio · by [NAN Marketing Agency](https://nidaayesha.com) — AI video ads & tools.*
