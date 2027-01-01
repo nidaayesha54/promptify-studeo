@@ -32,6 +32,9 @@ View your app in AI Studio: https://ai.studio/apps/drive/1TURwXZ0ex0jgTh5sgAqpMB
 - [AIPodcastVoice — Free AI Podcast Tools & Voices](https://nan-aipodcastvoice.surge.sh/) — free AI podcast voice tools, scripts and episode helpers.
 - [AIProductVideo — Free Product Video Scripts & Ads](https://nan-aiproductvideo.surge.sh/) — free product video script and ad concept tools for sellers.
 - [AIReelsMaker — Free AI Reels Maker Tools, Hooks & Guides](https://nan-aireels.surge.sh/) — free AI reels maker tools, hooks and short-video guides.
+- [Medical Billing Career Tools — Salary & Certifications](https://nan-billingcareer.surge.sh/) — free tools for medical billing careers, salaries and certifications.
+- [Free Medical Billing Software Finder & Cost Tools](https://nan-billingsoftware.surge.sh/) — compare medical billing software and estimate costs for free.
+- [Business Insurance Tools: Coverage & Cost Estimator](https://nan-bizinsurance.surge.sh/) — estimate business insurance coverage and costs online.
 
 ---
 *Built with AI Studio · by [NAN Marketing Agency](https://nidaayesha.com) — AI video ads & tools.*
